@@ -1,6 +1,6 @@
 :root {
   color-scheme: dark;
-  --bg: #05070d;
+  --bg: transparent;
   --panel: rgba(17, 24, 39, 0.78);
   --panel-strong: rgba(27, 38, 59, 0.92);
   --line: rgba(148, 163, 184, 0.35);
@@ -15,13 +15,10 @@
 }
 
 * { box-sizing: border-box; }
-html, body, #app { min-height: 100%; margin: 0; }
+html, body, #app { min-height: 100%; margin: 0; background: transparent; }
 body {
   color: var(--text);
-  background:
-    radial-gradient(circle at 15% 10%, rgba(114, 247, 212, 0.18), transparent 32%),
-    radial-gradient(circle at 80% 20%, rgba(138, 180, 255, 0.16), transparent 35%),
-    linear-gradient(145deg, #05070d 0%, #111827 100%);
+  background: transparent;
 }
 
 a { color: inherit; text-decoration: none; }
